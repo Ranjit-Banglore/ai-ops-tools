@@ -1,4 +1,6 @@
 # Dev ops tools
+- [Docker Guide](docs/docker.md)
+- [Dockerfile](docs/docker.md#2-dockerfile-example)
 
 ![important-devops-tools](images/devops-tools.png)
 
@@ -28,4 +30,5 @@ Automates build → test → deploy pipelines.
 
 ![software development lifecycle with dev ops tools](images/sdlc-devops.png)
  
+
 
